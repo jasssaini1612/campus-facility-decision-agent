@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from langchain_core.tools import tool
 from langchain_community.tools import DuckDuckGoSearchRun
 
-from rag import vector_store
+from facility_rag import vector_store
 
 load_dotenv()
 
